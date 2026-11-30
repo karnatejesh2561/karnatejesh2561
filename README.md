@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Tejesh%20Kumar%20Karna&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Salesforce%20Developer%20%7C%20React%20%26%20Next.js&descSize=18&descAlignY=60&descColor=00f5ff" width="100%" alt="header"/>
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Tejesh%20Kumar%20Karna&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Salesforce%20Developer%20%7C%20React%20%26%20Next.js&descSize=18&descAlignY=60&descColor=00f5ff" width="100%" alt="header"/> -->
 
 <a href="https://github.com/karnatejesh2561">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Hi+there%2C+I'm+Tejesh+%F0%9F%91%8B;Salesforce+Developer+%E2%9A%A1+Apex+%C2%B7+LWC+%C2%B7+Flows;Full-Stack+Engineer+%F0%9F%9A%80+React+%C2%B7+Next.js+%C2%B7+Node.js;Salesforce+Certified+Platform+Developer+I;Open+to+Remote+%26+Relocation+%F0%9F%8C%8D" alt="Typing SVG" />
